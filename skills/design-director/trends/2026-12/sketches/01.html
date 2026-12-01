@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Napfold</title>
+<style>
+:root{--ground:#FFFFFF;--ink:#111111;--dim:#6B6B6B;--line:#E6E6E6;--accent:#FF7A59}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:1200px;overflow:hidden;background:var(--ground);color:var(--ink);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+nav{display:flex;align-items:center;justify-content:space-between;padding:26px 88px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;letter-spacing:-.02em}
+.logo i{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 65% 35%,#fff 0 30%,var(--accent) 31%)}
+.links{display:flex;gap:28px;align-items:center;font-size:15px;color:var(--dim)}
+.links b{color:var(--ink);font-weight:500}
+.btn{background:var(--ink);color:#fff;border-radius:8px;padding:11px 18px;font-size:15px;font-weight:500}
+header{text-align:center;margin-top:84px}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-size:84px;line-height:1.02;letter-spacing:-.04em;font-weight:600;margin-top:20px}
+h1 span{color:#9A9A9A}
+.sub{font-size:19px;line-height:1.5;color:var(--dim);margin:26px auto 0;width:560px}
+.cta{display:inline-block;margin-top:34px;padding:15px 24px;font-size:17px}
+.small{font-size:14px;color:var(--dim);margin-top:16px}
+.tabs{display:inline-flex;margin-top:52px;background:#F2F2F2;border-radius:999px;padding:4px;font-size:15px;color:var(--dim)}
+.tabs span{padding:9px 18px;border-radius:999px}
+.tabs .on{background:var(--ink);color:#fff}
+.window{position:absolute;left:168px;top:860px;width:944px;height:420px;border:1px solid var(--line);border-radius:14px;background:#FAFAFA;box-shadow:0 30px 60px rgba(0,0,0,.06)}
+.bar{height:42px;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 16px;gap:8px}
+.bar i{width:11px;height:11px;border-radius:50%;background:#DADADA}
+.bar em{margin-left:auto;margin-right:auto;font-style:normal;font-size:12px;color:#8A8A8A;background:#fff;border:1px solid var(--line);border-radius:6px;padding:4px 120px}
+.timer{display:flex;align-items:center;gap:56px;padding:40px 72px}
+.dial{width:200px;height:200px;border-radius:50%;background:conic-gradient(var(--accent) 0 62%,#EFEFEF 62% 100%);display:grid;place-items:center}
+.dial div{width:164px;height:164px;border-radius:50%;background:#FAFAFA;display:grid;place-items:center;font-size:46px;font-weight:600;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.list{flex:1;font-size:16px}
+.list p{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line)}
+.list p span{color:var(--dim)}
+</style></head><body>
+<nav><div class="logo"><i></i>Napfold</div><div class="links"><span>Changelog</span><b>Log in</b><span class="btn">Get Napfold</span></div></nav>
+<header>
+<div class="eyebrow">A nap timer for your Mac</div>
+<h1>Lie down for twenty.<br>Get up <span>for the rest.</span></h1>
+<p class="sub">Napfold dims your screens, holds your notifications and wakes you gently before deep sleep sets in.</p>
+<span class="btn cta">Get Napfold</span>
+<p class="small">One-time purchase, $4. macOS 15 or later.</p>
+<div class="tabs"><span class="on">At your desk</span><span>On the train</span><span>After lunch</span></div>
+</header>
+<div class="window"><div class="bar"><i></i><i></i><i></i><em>napfold</em></div>
+<div class="timer"><div class="dial"><div>12:24</div></div>
+<div class="list"><p>Screens dimmed<span>2 displays</span></p><p>Notifications held<span>until 14:20</span></p><p>Wake with<span>rising light</span></p></div></div></div>
+</body></html>
