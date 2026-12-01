@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Lakehus</title>
+<style>
+:root{--ground:#7A5E48;--cream:#F4E9D8;--ink:#2A1E14;--glow:#F6DDB0}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:1200px;overflow:hidden;background:var(--ground);color:var(--cream);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.light{position:absolute;inset:0;overflow:hidden}
+.blind{position:absolute;left:640px;top:-160px;width:620px;height:1100px;transform:skewX(-14deg) rotate(4deg);background:repeating-linear-gradient(180deg,rgba(246,221,176,.55) 0 30px,transparent 30px 52px);filter:blur(5px);mask-image:linear-gradient(90deg,transparent,#000 22%,#000 70%,transparent)}
+.wash{position:absolute;inset:0;background:radial-gradient(ellipse at 74% 38%,rgba(246,221,176,.32),transparent 60%)}
+.leaf{position:absolute;left:820px;top:200px;filter:blur(7px);opacity:.42}
+nav{position:absolute;top:28px;left:50%;transform:translateX(-50%);display:flex;gap:26px;align-items:center;background:rgba(244,233,216,.16);backdrop-filter:blur(12px);border:1px solid rgba(244,233,216,.25);border-radius:999px;padding:10px 12px 10px 24px;font-size:15px}
+nav b{font-weight:600;margin-right:10px}
+nav .btn{background:var(--cream);color:var(--ink);border-radius:999px;padding:8px 16px}
+.copy{position:absolute;left:72px;bottom:90px;width:600px}
+h1{font-family:"Bodoni 72","Didot","Iowan Old Style","Times New Roman",serif;font-weight:400;font-size:96px;line-height:.98;letter-spacing:-.03em;transform:scaleX(.86);transform-origin:left}
+h1 em{font-style:italic}
+.copy p{font-size:20px;line-height:1.5;margin-top:26px;color:rgba(244,233,216,.85);width:470px}
+.row{display:flex;gap:12px;margin-top:34px}
+.b{padding:16px 26px;border-radius:8px;font-size:17px}
+.b1{background:var(--cream);color:var(--ink)}
+.b2{border:1px solid rgba(244,233,216,.5)}
+.small{font-size:14px;margin-top:14px;color:rgba(244,233,216,.65)}
+</style></head><body>
+<div class="light"><div class="wash"></div><div class="blind"></div>
+<svg class="leaf" width="300" height="420" viewBox="0 0 300 420"><g fill="#2A1E14"><path d="M150 410 C150 300 140 200 160 40" stroke="#2A1E14" stroke-width="6" fill="none"/><ellipse cx="110" cy="140" rx="70" ry="34" transform="rotate(-30 110 140)"/><ellipse cx="200" cy="200" rx="80" ry="36" transform="rotate(25 200 200)"/><ellipse cx="100" cy="280" rx="74" ry="32" transform="rotate(-20 100 280)"/><ellipse cx="190" cy="90" rx="56" ry="26" transform="rotate(35 190 90)"/></g></svg></div>
+<nav><b>Lakehus</b><span>Rooms</span><span>Sauna</span><span>Getting here</span><span class="btn">Book a night</span></nav>
+<div class="copy">
+<h1>Four rooms by the lake. <em>Nothing to do.</em></h1>
+<p>A guesthouse of twelve beds on the west shore, with a wood sauna on the jetty and breakfast until noon.</p>
+<div class="row"><span class="b b1">Book a night</span><span class="b b2">See the rooms</span></div>
+<p class="small">From €140 a night. Closed in March.</p>
+</div>
+</body></html>

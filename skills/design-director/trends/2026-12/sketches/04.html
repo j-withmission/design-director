@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Maze &amp; Wright</title>
+<style>
+:root{--ground:#EDEAE0;--ink:#1A1A1A;--dim:#4A4A4A;--accent:#1A1AFF}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:1200px;overflow:hidden;background:var(--ground);color:var(--ink);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 56px}
+nav .logo{font-weight:800;font-size:30px;letter-spacing:-.04em}
+.links{display:flex;gap:44px;align-items:center;font-size:16px}
+.box{display:flex;align-items:center;gap:14px;border:1px solid var(--ink);padding:5px 5px 5px 14px;font-size:16px}
+.box i{width:30px;height:30px;background:var(--ink);color:var(--ground);display:grid;place-items:center;font-style:normal}
+.hero{display:grid;grid-template-columns:1fr 380px;gap:80px;padding:120px 56px 0;align-items:end}
+h1{font-size:88px;line-height:.98;letter-spacing:-.045em;font-weight:600}
+h1 span{color:#8A877F}
+.right p{font-size:18px;line-height:1.5}
+.right p a{color:var(--accent);text-decoration:none}
+.right .box{display:inline-flex;margin-top:28px;background:var(--ink);color:var(--ground);padding:8px 8px 8px 16px}
+.right .box i{background:var(--ground);color:var(--ink)}
+.strip{display:flex;justify-content:space-around;align-items:center;margin-top:72px;border-top:1px solid #D6D2C5;border-bottom:1px solid #D6D2C5;height:70px;font-size:19px;color:#9A968B;font-weight:600;letter-spacing:.02em}
+.photos{display:grid;grid-template-columns:1fr 1fr 1fr;height:600px}
+.p1{background:linear-gradient(160deg,#3B4A3A,#1E2A20)}
+.p1 div{margin:70px auto 0;width:200px;height:280px;background:#F2EEE3;box-shadow:12px 18px 0 rgba(0,0,0,.25);transform:rotate(-6deg);padding:22px;font-family:"Iowan Old Style",Georgia,serif;font-size:28px;line-height:1.05;color:#1A1A1A}
+.p1 div b{display:block;width:60px;height:60px;border-radius:50%;background:var(--accent);margin-top:80px}
+.p2{background:linear-gradient(180deg,#C9BBA4,#8C7A62);position:relative}
+.p2 div{position:absolute;left:60px;right:60px;top:90px;bottom:70px;background:#1A1A1A;border-radius:6px;border:8px solid #2C2C2C}
+.p2 div::after{content:"Opening hours, 1971–now";position:absolute;left:22px;top:22px;color:#EDEAE0;font-size:22px;font-weight:600;letter-spacing:-.02em;width:180px}
+.p3{background:linear-gradient(200deg,#E7E3D8,#B9B3A6);position:relative}
+.p3 div{position:absolute;left:90px;top:60px;width:240px;height:340px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 70%,60% 100%,0 100%)}
+</style></head><body>
+<nav><div class="logo">Maze &amp; Wright</div><div class="links"><span>Work</span><span>Process</span><span>Studio</span><span class="box">Book an intro call<i>→</i></span></div></nav>
+<section class="hero">
+<h1>Your shop grew up. Your sign <span>didn't.</span></h1>
+<div class="right"><p>We rename, redraw and rebuild the identities of family businesses that have outgrown the logo a cousin made. <a>Twelve this year.</a></p><span class="box">Book an intro call<i>→</i></span></div>
+</section>
+<div class="strip"><span>Holm Bakery</span><span>Fennick &amp; Sons</span><span>Okra Cycles</span><span>Bright Lane Dental</span><span>Pell Hardware</span></div>
+<div class="photos"><div class="p1"><div>Holm Bakery, since 1958<b></b></div></div><div class="p2"><div></div></div><div class="p3"><div></div></div></div>
+</body></html>

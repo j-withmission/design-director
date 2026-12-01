@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Harbour FM</title>
+<style>
+:root{--ground:#000000;--ink:#EDEDED;--dim:#8A8A8A;--accent:#E8461E;--brown:#7A5A3A;--blue:#4A7BF0}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:1200px;overflow:hidden;background:var(--ground);color:var(--ink);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.top{display:flex;justify-content:space-between;align-items:center;padding:30px 40px;font-size:14px;color:var(--dim)}
+.top b{color:var(--ink);font-weight:500;font-size:18px;letter-spacing:-.01em}
+.live{display:flex;align-items:center;gap:8px}
+.live i{width:8px;height:8px;background:var(--accent)}
+.mono{font-family:"SF Mono",Menlo,Consolas,monospace}
+.eyebrow{padding:40px 40px 0;font-size:14px;color:var(--dim);display:flex;gap:10px;align-items:center}
+.eyebrow i{width:7px;height:7px;background:var(--accent)}
+h1{padding:14px 40px 0;font-size:104px;line-height:1;font-weight:300;letter-spacing:-.03em}
+canvas{display:block;margin-top:40px}
+.foot{position:absolute;left:40px;right:40px;top:910px;display:flex;justify-content:space-between;align-items:flex-end}
+.foot p{width:520px;font-size:24px;line-height:1.4;color:#BDBDBD}
+.btns{display:flex;gap:10px}
+.b{padding:16px 24px;font-size:17px;border-radius:4px}
+.b1{background:var(--accent);color:#fff}
+.b2{border:1px solid #444}
+.readout{position:absolute;left:40px;top:770px;font-size:44px;color:var(--accent)}
+.readout small{display:block;font-size:12px;color:var(--dim);font-family:"Helvetica Neue",Arial,sans-serif;margin-bottom:4px}
+.dock{position:absolute;bottom:36px;left:50%;transform:translateX(-50%);display:flex;gap:24px;background:#161616;border:1px solid #262626;border-radius:999px;padding:12px 26px;font-size:15px;color:#CFCFCF}
+</style></head><body>
+<div class="top"><b>Harbour FM</b><span class="live mono"><i></i>ON AIR 21:40</span></div>
+<div class="eyebrow"><i></i>Community radio from the north quay</div>
+<h1>Night shift, on air.<br>Request a song.</h1>
+<canvas id="c" width="1280" height="250"></canvas>
+<div class="readout mono"><small>Now playing · bpm</small>092.00</div>
+<div class="foot"><p>Six hours of records chosen by the people still awake. Text the studio and we play it before the tide turns.</p>
+<div class="btns"><span class="b b1">Listen live</span><span class="b b2">Send a request</span></div></div>
+<div class="dock"><span>Schedule</span><span>Hosts</span><span>Archive</span><span>Requests</span></div>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d');const s=8;
+let seed=6301;function r(){seed=(seed*16807)%2147483647;return seed/2147483647}
+for(let i=0;i<160;i++){const t=i/160*Math.PI*14;const amp=Math.abs(Math.sin(t))*0.7+0.3;
+ const h=Math.round((amp*13)*(0.6+r()*0.4));
+ for(let j=-h;j<=h;j++){const a=Math.abs(j)/14;
+  x.fillStyle=a<0.25?'#E8461E':a<0.6?'#7A5A3A':'#4A7BF0';
+  if(r()>a*0.55) x.fillRect(i*s,125+j*s-3,s-2,s-2);}}
+x.fillStyle='#EDEDED';x.fillRect(640,0,2,250);
+</script>
+</body></html>
