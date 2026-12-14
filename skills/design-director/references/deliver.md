@@ -129,6 +129,8 @@ are a verdict. Walk the list against the screenshot, not the code.
 - Triple adjectives ("fast, simple, and powerful")
 - Headlines that describe the category instead of the product
 - Placeholder testimonials with alliterative names
+- Prompt fragments, implementation instructions or review notes left in
+  visible text; design reasoning explained on the screen itself
 
 **Imagery**
 
@@ -194,6 +196,25 @@ the same direction as the rest, built, and screenshotted:
 An unstyled state is an unfinished screen. Say so rather than reporting the
 surface complete.
 
+## The use pass
+
+A screenshot shows what a screen looks like, not whether it works. Under
+every tier that reaches Deliver:
+
+- **Do the thing the screen promises.** Run the main action and one recovery
+  path (cancel, undo, retry, correct a mistake), and check both the visible
+  result and the underlying state. A control that changes something says what
+  it will do, and its confirmation agrees. Label simulated actions in a demo.
+- **Feed it real content.** The longest real names, labels and values the
+  surface can hold, on the narrowest width it supports. Check that each value
+  still reads as belonging to its own item.
+- **Re-check what was already approved.** A cue or interaction the user
+  accepted earlier still works after this change, in a second state or on a
+  second screen: the same item stays selected when a map switches to a list.
+  Ask only when the new requirement conflicts with that choice.
+
+Report what was exercised and name what was not.
+
 ## Pre-sign-off checklist
 
 Run this before showing the user, and show them the screenshots, not this
@@ -207,8 +228,10 @@ list.
 - Native components wherever custom ones weren't earning their place
 - States in scope built and screenshotted; out-of-scope states named as
   unstyled
-- Redesign runs only: long-text, narrow-viewport, and dark-mode variants looked
-  at where they apply
+- Use pass done: main action and a recovery path exercised, longest real
+  content checked, previously approved cues still working
+- Redesign runs only: narrow-viewport and dark-mode variants looked at where
+  they apply
 - Charts went through `dataviz`; artifacts went through `artifact-design`
 - Lighthouse run on every web surface: accessibility at 90 or above, the
   other three scores logged in the record, heavy media dealt with

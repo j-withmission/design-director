@@ -213,7 +213,7 @@ accent" gives the detector nothing to snap to.
    elements, or the pinned trends digest change. A new brief starts a new
    baseline; scores across briefs are not comparable.
 
-Cost: one call, about 60 seconds and $0.35 on `fable`.
+Cost: one call, about 60 seconds on `fable`.
 
 ## Prompt
 
