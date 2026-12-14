@@ -5,7 +5,7 @@
 A design process for Claude Code, for any surface a person will look at: an app
 screen, a landing page, a dashboard, an internal tool, a report. It runs a
 separate critic that sees only a screenshot, never the code, so the agent is not
-grading its own work. It has three cost tiers, from a three-cent spot check that
+grading its own work. It has three cost tiers, from a single-call spot check that
 runs after any UI change to a full redesign with seeded directions. When the
 design has inspiration images, one strong model writes a cached reference brief
 once and every critic reads that text instead of the pictures. Every design keeps
@@ -100,9 +100,9 @@ is produced:
 - **Inspiration images are read once.** A strong model writes the reference
   brief from the moodboard and the critics read that text; the images are
   never shown again. Impeccable has no stated inspiration-image path.
-- **Three tiers with published costs and a stop rule.** Spot check, Review,
-  Redesign, at roughly $0.03, $0.35 a round, and $3 to $5, each gated and each
-  ending at a plateau rather than when the user stops asking.
+- **Three tiers with a stop rule.** Spot check, Review and Redesign, each
+  bounded and each ending at a set point rather than when the user stops
+  asking.
 - **A per-surface design record** with baseline, critic history, provider and
   model beside every score, and the rejected directions, so a surface can be
   re-scored on a newer model or a rejected direction retried.
@@ -117,11 +117,11 @@ good.
 
 ## The three tiers
 
-| Tier | When | What runs | Model | Measured cost |
+| Tier | When | What runs | Model | Measured time |
 |---|---|---|---|---|
-| **Spot check** | Any task touched a screen; runs at the end, before "done" | Pairwise against the last shot, rules check against the brief, at most two nudges. No score. | `sonnet` | ~10 s, $0.03 |
-| **Review** | A surface's baseline slipped: spot check escalated, or the user says "make this better" / "this looks off" | The critic loop on the existing direction, three critic repeats per round, median score | `opus` critic, session model implements | ~$0.35 and 2 min per round |
-| **Redesign** | New surface, or the user wants the highest score the direction can reach | Reference brief, then Discover diverge (three seeded directions, each scored), then the critic loop to plateau | `fable` brief, `opus` critic, session model implements | ~$3 to $5 for three directions plus four rounds |
+| **Spot check** | Any task touched a screen; runs at the end, before "done" | Pairwise against the last shot, rules check against the brief, at most two nudges. No score. | `sonnet` | ~10 s |
+| **Review** | A surface's baseline slipped: spot check escalated, or the user says "make this better" / "this looks off" | The critic loop on the existing direction, three critic repeats per round, median score | `opus` critic, session model implements | ~2 min per round |
+| **Redesign** | New surface, or the user wants the highest score the direction can reach | Reference brief, then Discover diverge (three seeded directions, each scored), then the critic loop to plateau | `fable` brief, `opus` critic, session model implements | not measured |
 
 ### Detector
 
@@ -170,7 +170,7 @@ never scores a page for being on trend. Under Redesign it asks which
 register you want: follow the month, counter it, ignore it, or let the
 directions differ, one following and one countering. The brief writer and
 Discover read the digest; the critic only reports a register line beside its
-score. About $1 to $3 a month. See
+score. See
 [`references/trends.md`](skills/design-director/references/trends.md).
 
 ## Install

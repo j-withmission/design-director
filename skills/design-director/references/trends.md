@@ -50,8 +50,8 @@ touches the score.
    preamble becomes "The screenshots are attached to this message, in this
    order: [FILE NAMES]. Do not open any files in the workspace."
 
-Cost: about thirty images in one call, roughly 1 to 3 USD a month. One call,
-no repeats: a digest is a read, not a score.
+Cost: one call a month over about thirty images, with no repeats: a digest is
+a read, not a score.
 
 ## The digest prompt
 

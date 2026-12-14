@@ -2,7 +2,7 @@
 
 The cheapest tier. It runs at the end of any task that changed a screen,
 before the task reports done, and its job is to nudge, not to grade. One
-`sonnet` call, about 10 seconds and $0.03. It never produces a score.
+`sonnet` call, about 10 seconds. It never produces a score.
 
 ## What it does
 
@@ -70,9 +70,16 @@ if one exists:
    detector could not run, shoot with `scripts/shot.sh` at the viewport
    size the surface was last shot at, and log the detector column as "not
    run". Look at the shot yourself first; a clipped label or an unloaded
-   font is a bug, fix it before spending anything.
+   font is a bug, fix it before spending anything. Also check it with the
+   longest real labels and data the surface can hold, not only tidy sample
+   values, and check that no prompt fragment, implementation note or review
+   note has ended up in visible copy.
 2. Find the previous shot for this surface in the design record's spot log
    (or the last review round). If there is none, skip the pairwise step.
+   Shoot the new one from the same starting state as the previous: same
+   records, order, filters, selection, scroll position, viewport and theme.
+   If the change is itself a new default, say so in the log row. A shot with
+   the answer already open does not show whether someone could find it.
 3. Spawn a `sonnet` subagent, fresh context, instructions beginning with the
    Read-only preamble used by the critic, the new PNG path (and the previous
    PNG path for the pairwise step), then the prompts below. In bb, that is
