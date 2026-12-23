@@ -128,7 +128,14 @@ fi
 
 catalog="$("$BB" provider models "$provider" --json 2>/dev/null | jq_mode models)"
 [ -n "$catalog" ] || die "no model catalog for provider '$provider'."
-has_model() { printf '%s\n' "$catalog" | cut -f1 | grep -qx "$1"; }
+# -F: ids can end in "[1m]", which a regex would read as a character class.
+has_model() { printf '%s\n' "$catalog" | cut -f1 | grep -qxF -- "$1"; }
+# First listed id the catalog has; the first one when it has none of them.
+first_model() {
+  local m
+  for m in "$@"; do has_model "$m" && { echo "$m"; return; }; done
+  echo "$1"
+}
 default_model() { printf '%s\n' "$catalog" | awk -F'\t' '$2=="default"{print $1; exit}'; }
 model_effort() { printf '%s\n' "$catalog" | awk -F'\t' -v m="$1" '$1==m{print $3; exit}'; }
 
@@ -137,11 +144,17 @@ model_effort() { printf '%s\n' "$catalog" | awk -F'\t' -v m="$1" '$1==m{print $3
 if [ -z "$model" ]; then
   case "$provider" in
     claude-code)
+      # Newest first, then the previous generations for a bb whose catalog
+      # has not caught up. Some catalogs list the 1M variant as "[1m]".
+      opus=(claude-opus-5-6 "claude-opus-5-6[1m]" claude-opus-5-5 "claude-opus-5-5[1m]" "claude-opus-5[1m]" claude-opus-5)
+      sonnet=(claude-sonnet-5-6 "claude-sonnet-5-6[1m]" claude-sonnet-5-5 "claude-sonnet-5-5[1m]" claude-sonnet-5)
       case "$role" in
-        brief)  model="claude-fable-5-1"; has_model "$model" || model="claude-opus-5[1m]" ;;
-        critic) model="claude-opus-5[1m]" ;;
-        spot)   model="claude-sonnet-5" ;;
-        trends) model="claude-opus-5[1m]"; has_model "$model" || model="claude-fable-5-1" ;;
+        brief)  model="$(first_model claude-fable-5-1 "${opus[@]}")" ;;
+        critic) model="$(first_model "${opus[@]}")"
+                # Opus 5.5 and later default to medium; the critic runs at high.
+                [ -n "$reasoning" ] || reasoning="high" ;;
+        spot)   model="$(first_model "${sonnet[@]}")" ;;
+        trends) model="$(first_model "${opus[@]}" claude-fable-5-1)" ;;
       esac
       ;;
     codex)
