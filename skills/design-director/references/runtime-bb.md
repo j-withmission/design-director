@@ -85,9 +85,14 @@ Then role to model, from `bb provider models <provider> --json`:
 
 | Provider | Brief | Critic | Spot | Trends |
 |---|---|---|---|---|
-| `claude-code` | `claude-fable-5-1`, else `claude-opus-5[1m]` | `claude-opus-5[1m]` | `claude-sonnet-5` | `claude-opus-5[1m]`, else `claude-fable-5-1` |
+| `claude-code` | `claude-fable-5-2`, else `claude-opus-5-6` | `claude-opus-5-6`, reasoning high | `claude-sonnet-5-6` | `claude-opus-5-6`, else `claude-fable-5-2` |
 | `codex` | `gpt-5.6-sol`, reasoning high | `gpt-5.6-sol`, reasoning high | `gpt-5.6-sol`, reasoning low | `gpt-5.6-sol`, reasoning high |
 | anything else | the catalog's `isDefault` model at its `defaultReasoningEffort` | same | same | same |
+
+On `claude-code`, a catalog without the 5.6 models falls back to the newest
+Opus or Sonnet it does list (5.5, then 5), and one without Fable 5.2 falls
+back to Fable 5.1. The critic's reasoning is set to
+high because Opus 5.5 and later default to medium.
 
 Never `haiku`, on any role. `bb-critics.sh` refuses it.
 
@@ -95,14 +100,15 @@ Never `haiku`, on any role. `bb-critics.sh` refuses it.
 
 Everything the README reports — Sonnet 20/20 pairwise, Opus scores holding
 within a point across repeats, the 3-to-8 score range — was measured on
-Claude models. A run on `codex`, `pi` or an ACP agent is a **different
+Claude models on 2026-09-11, before the 5.6 models, and has not been re-run on
+them. A run on `codex`, `pi` or an ACP agent is a **different
 configuration**, not a cheaper version of the same one. Its numbers are
 internally comparable and nothing else: do not compare them with a Claude
 score, and do not carry a baseline across providers.
 
 So every baseline row, every critic round and every spot row in the design
 record carries a **configuration** value next to the score:
-`claude-code/claude-opus-5[1m]/high`, `codex/gpt-5.6-sol/high`. Changing the
+`claude-code/claude-opus-5-6/high`, `codex/gpt-5.6-sol/high`. Changing the
 provider or the model starts a new baseline row, the same as changing the
 prompt, the brief hash or the pinned trends digest's hash.
 `bb-critics.sh` prints the string to paste.
@@ -116,7 +122,7 @@ One critic is one hidden child thread:
   --project "$BB_PROJECT_ID" \
   --environment "$BB_ENVIRONMENT_ID" \
   --parent-self \
-  --provider claude-code --model 'claude-opus-5[1m]' --reasoning-level high \
+  --provider claude-code --model claude-opus-5-6 --reasoning-level high \
   --permission-mode accept-edits \
   --visibility hidden \
   --title "design-director critic 1/3" \
