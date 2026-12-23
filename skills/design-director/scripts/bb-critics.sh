@@ -148,13 +148,14 @@ if [ -z "$model" ]; then
       # has not caught up. Some catalogs list the 1M variant as "[1m]".
       opus=(claude-opus-5-6 "claude-opus-5-6[1m]" claude-opus-5-5 "claude-opus-5-5[1m]" "claude-opus-5[1m]" claude-opus-5)
       sonnet=(claude-sonnet-5-6 "claude-sonnet-5-6[1m]" claude-sonnet-5-5 "claude-sonnet-5-5[1m]" claude-sonnet-5)
+      fable=(claude-fable-5-2 "claude-fable-5-2[1m]" claude-fable-5-1)
       case "$role" in
-        brief)  model="$(first_model claude-fable-5-1 "${opus[@]}")" ;;
+        brief)  model="$(first_model "${fable[@]}" "${opus[@]}")" ;;
         critic) model="$(first_model "${opus[@]}")"
                 # Opus 5.5 and later default to medium; the critic runs at high.
                 [ -n "$reasoning" ] || reasoning="high" ;;
         spot)   model="$(first_model "${sonnet[@]}")" ;;
-        trends) model="$(first_model "${opus[@]}" claude-fable-5-1)" ;;
+        trends) model="$(first_model "${opus[@]}" "${fable[@]}")" ;;
       esac
       ;;
     codex)

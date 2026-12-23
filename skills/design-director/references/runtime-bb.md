@@ -85,12 +85,13 @@ Then role to model, from `bb provider models <provider> --json`:
 
 | Provider | Brief | Critic | Spot | Trends |
 |---|---|---|---|---|
-| `claude-code` | `claude-fable-5-1`, else `claude-opus-5-6` | `claude-opus-5-6`, reasoning high | `claude-sonnet-5-6` | `claude-opus-5-6`, else `claude-fable-5-1` |
+| `claude-code` | `claude-fable-5-2`, else `claude-opus-5-6` | `claude-opus-5-6`, reasoning high | `claude-sonnet-5-6` | `claude-opus-5-6`, else `claude-fable-5-2` |
 | `codex` | `gpt-5.6-sol`, reasoning high | `gpt-5.6-sol`, reasoning high | `gpt-5.6-sol`, reasoning low | `gpt-5.6-sol`, reasoning high |
 | anything else | the catalog's `isDefault` model at its `defaultReasoningEffort` | same | same | same |
 
 On `claude-code`, a catalog without the 5.6 models falls back to the newest
-Opus or Sonnet it does list (5.5, then 5). The critic's reasoning is set to
+Opus or Sonnet it does list (5.5, then 5), and one without Fable 5.2 falls
+back to Fable 5.1. The critic's reasoning is set to
 high because Opus 5.5 and later default to medium.
 
 Never `haiku`, on any role. `bb-critics.sh` refuses it.

@@ -509,8 +509,8 @@ when spawning a subagent. Where `fable` is unavailable, use `opus` for the
 reference brief. Never substitute `sonnet` for a scoring critic, and never
 use `haiku` as an implementer.
 
-The aliases follow the newest release: as of 2026-12-23 `opus` is Opus 5.6
-and `sonnet` is Sonnet 5.6. The table above was measured before those models
+The aliases follow the newest release: as of 2026-12-23 `opus` is Opus 5.6,
+`sonnet` is Sonnet 5.6 and `fable` is Fable 5.2. The table above was measured before those models
 and has not been re-run on them. Log the version the critic ran on
 (`opus-5-6`), not the bare alias, and treat a new version as a new critic
 model: re-score the surface for a new baseline row before comparing.
