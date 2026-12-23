@@ -292,8 +292,9 @@ request. Merging the pull request is how the owner accepts a digest; an
 unmerged one is a draft, and nothing reads it. The routine was created on
 2026-10-29 (first of the month at 08:00 UTC, no connectors):
 https://claude.ai/code/routines/trig_01UPdYJX9R4reJHkja5V8NRc.
-Its model is set on that page: choose the current Opus, never Sonnet. Each
-digest's header records the model that wrote it.
+No model is pinned there, so it runs on the default. Each digest's header
+records the model that wrote it; if that is ever a Sonnet, pin the current
+Opus on that page and redo the digest.
 It clones the default branch, so the scan has to be merged before it can
 run. The routine's prompt, to paste as is:
 
