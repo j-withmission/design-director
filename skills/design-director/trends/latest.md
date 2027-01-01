@@ -1,103 +1,103 @@
-Trends digest 2026-12 · date: 2026-12-01 · model: claude-opus-5-5 · sites: 22 of 30 · sources: minimal.gallery, onepagelove.com, www.darkmodedesign.com, httpster.net · manifest: trends/2026-12/manifest.tsv · hash: 1c559d42c66b
+Trends digest 2027-01 · date: 2027-01-01 · model: claude-opus-5-6 · sites: 28 of 30 · sources: minimal.gallery, onepagelove.com, www.darkmodedesign.com · manifest: trends/2027-01/manifest.tsv · hash: 4df5c5eaea66
 
-Sites read: 22, from minimal.gallery, onepagelove.com, www.darkmodedesign.com, httpster.net
+Sites read: 28, from minimal.gallery, onepagelove.com, www.darkmodedesign.com
 
 The month's default:
-- Light and warm. About 15 of 22 frames sit on a light ground, and about 7 of those are warm: putty and cream off-whites (#E6E5DC, #EDEAE0, #F5F0EA, #FBFAF2) or a warm photo field. Only about 4 are near-black (#000000–#111111).
-- A sentence-case headline that ends on a full stop, in two short clauses: a tight grotesk at 500–700 on product and studio pages (about 6), or a condensed transitional serif (about 4). "Talk to your books. Keep what you learn." is the shape.
-- The headline is centred above the fold with a short grey subline and one dark, small-radius button (4–10px, #111111), not a pill. About 7 pages put the CTA as a near-black rounded rectangle or a box with an arrow tile.
-- The product or the work sits in the lower half, cropped by the fold: an app window, a tilted board, laptop and poster mockups, a two-photo split. About 9 of the readable pages.
-- One warm accent where there is one: orange-red (#E8461E–#FF5A2E) or coral (#FF7A59) on about 5 pages, used on the CTA, an eyebrow or one word.
-- About 5 of 22 frames are still intros or loaders (a lone wordmark, a blank cream field with a ghosted photo, a white field between gradient bands); the default shows on the other 17.
+- No colour in the ground. Half the frames (14 of 28) are pure white or a cool off-white (#FFFFFF, #FAFAFA, #F5F6F7) and about 12 are near-black (#000000–#161616). Warm cream and putty are gone.
+- A sentence-case grotesk headline at 42–72px, regular to medium weight (400–500) more often than bold, tracked tight. About 9 of the 18 readable pages; about 6 of the 18 end the headline on a full stop.
+- The centred stack: headline, grey subline of two or three lines, one filled button beside a quieter second one, then a line of small proof or terms. About 7 of the 18.
+- The filled button is the ground's opposite, black on white or white on black, and is a full pill more often than a 10px rectangle. Where the button has a colour it is a saturated blue or green.
+- Work or product shown as tilted rounded cards, fanned in an arc or scattered at the edges, or as a desktop screen or phones cropped by the fold. About 6 of the 18.
+- About 10 of 28 frames are intros, loaders or pages caught mid-reveal (a percentage counter, a lone wordmark, a ghosted figure, half-faded text); the default is read from the other 18.
 
 Palette:
-- Light grounds: pure #FFFFFF or #F9F9F9 on product pages; warm off-white #E6E5DC–#FBFAF2 on studio and portfolio pages. Ink is #111111–#1A1A1A, sublines #6B6B6B.
-- Dark grounds: #000000–#111111 with text #EDEDED; one near-black is tinted by a mint #B8F0D8 dither.
-- Accents: orange-red #E8461E, #F04E12, #FF4A2E; a coral-to-pink gradient #FF8A4C→#FF5E7E on one CTA; electric blue #1A1AFF as plain text; a postal navy #004B87. One accent per page.
-- Warm photo fields replace flat colour on 3 pages: brown #7A5E48 with sunlight bands, a backlit cream curtain, a pale cream field with a ghosted building.
-- One flat mid-grey ground (#B8B8B8) with black type.
+- Light: #FFFFFF with ink #0A0A0A–#1C1C1D, sublines about #6B6B6B, quiet fills #F4F4F4–#F6F6F6. One page sets a cool grey panel (#F5F6F7) inside white.
+- Dark: #000000, #0A0A0B, #0E100F, #101010, #141414, #161616. Text is off-white, and on one page cream.
+- Blue is the commonest accent: #2B7FFF, #0573E3, #467CEA, #2D9FCB and a pale #9FBEFF as link text. About 5 frames.
+- Green is second: a vivid #5EE800, a #0AE448→#ABFF84 gradient bar, a soft #BCDE9C block. About 3 frames.
+- Single uses: loader yellow #FFCC00, a pale gold line, a tan headline word, a red logo block (#E01E40).
+- About 12 frames carry no interface colour at all; any colour comes from photographs.
 
 Type:
-- Condensed transitional serif, sentence case, 48–64px, often with one italic phrase: about 4 pages. This is the month's new display voice.
-- Grotesk at 500–700, tight tracking, sentence case, centred or left: about 6 pages. Still the product-page default.
-- Two-tone headlines are back: the last word in grey (#4A4A4A on #111111), one phrase in a coral gradient, key nouns in blue, or words wrapped in icon chips. About 4 pages.
-- Heavy wordmarks survive on 3 pages (wide caps centred, lowercase heavy grotesk edge to edge, a swash display face edge to edge), down from about 10.
-- Small uppercase grotesk at 11–13px with wide tracking for nav and eyebrows on about 6 pages. Mono appears in pill labels, a clock and a logo, never as a headline.
-- Bitmap and pixel faces return as texture: a pixel serif on dither, a pixel display logo.
+- Neutral and geometric grotesks carry almost everything, and headline and body are usually the same family.
+- Two-tone headlines continue on 2 pages: a last word in tan, and a last word in a green italic serif inside a bold grotesk line.
+- Serif is close to absent as a headline face. It appears as an edge-to-edge lowercase wordmark, a blurred logo and one italic caption.
+- Heavy condensed caps on 3 frames: cover lines, a section title, a loader number.
+- Mono is a label face: an uppercase eyebrow and a usage count. One page is set in it entirely.
+- A large name along the bottom edge on 2 frames, one in slab-like serif, one in blackletter.
 
 Layout:
-- The centred stack: eyebrow, headline, grey subline, one button, a small reassurance line ("Free plan: …", "Free until 2027."), then a segmented tab row and a product frame below the fold line. About 3 product pages follow it almost exactly.
-- A segmented tab control (a pill with a dark active segment) above the product demo on 3 pages: "At your desk / On the bus / In bed", "Board / AI assistant / Calendar", "Grid / List".
-- Nav either spreads small links across the top with a dark CTA top right (about 7), or collapses into a centred floating pill or dock (about 4: a frosted pill at top, a dark "Menu" pill, a bottom-centred link bar, a bottom dock).
-- Studio pages split the top: headline left and a paragraph plus CTA right, or three text columns with award badges.
-- Full-bleed photo heroes with tiny text at the edges: about 5, including two caught mid-slideshow.
-- Dense image walls with no headline on 2 pages (a 100-tile grid, a filmstrip of work thumbnails along the bottom).
-- Cookie banners cover the lower third on 3 frames.
+- Centred hero on about 7 readable pages; a left-aligned headline with empty space to its right on dark pages.
+- Four equal columns under the hero on 3 pages: service cards, service cells between hairlines, start-here cards. One portfolio runs four text columns at the top.
+- Nav is a full-width row with the filled button at the far right, or a small floating capsule: centred at the top on 3 frames, at the bottom on 1. The active item sits in its own grey pill.
+- Cookie notices are floating rounded cards in a bottom corner on 4 frames, covering the hero image.
+- Large rounded containers (24–32px radius) hold the product or the whole hero, inset 16–72px from the frame.
+- Small proof sits close to the button: star ratings, project counts, download counts, user counts.
 
 Material:
-- Pixel art and 1-bit dither: a full-frame pixel-art street scene, a pixel-grid waveform as the hero image, a mint-on-black dithered chess board. About 3 pages, the month's clearest new finish.
-- Warm window light: sunlight through blinds and leaves thrown on a wall, a figure against backlit curtains, film-grain warmth on event photos. About 3 pages.
-- Real photography of people and objects outnumbers renders. Renders survive as one glossy space-suit figure and one set of glass marbles on stairs.
-- Device and print mockups: laptop, phone, poster, billboard, monitor. About 3 pages.
-- App UI as the hero: a browser window with traffic lights, a menu-bar panel with toggles and a time slider, a board tilted in perspective.
-- Soft blur: icon chips with a gaussian halo, a frosted nav pill.
+- Tilted cards with soft grey shadows on 3 pages; phones fanned the same way on a fourth.
+- Dot grids and dither: a white-on-blue dithered terrain, a dotted map, scattered character cells, and faint dot grids behind two heroes. About 5 frames.
+- A recreated desktop with menu bar, clock and wallpaper as the product frame on 2 pages.
+- Dark mineral texture: concrete, slate and cut stone in near-black, on 2 pages.
+- One fibre-like bundle of fine lines on black; one faint teal glow behind a headline. Glossy 3D objects are absent.
+- One paper-grain ground.
 
 Motion (as far as a still shows it):
-- Intros and loaders on about 5 of 22: a single small image on white, a centred wordmark with the nav still faded, a flat #F2F2F2 field with one corner line, a cream field with a ghosted photo, a blank slide between gradient bands.
-- Explicit play prompts: "Tap anyone", "Drag to move around", "Hold Space to talk", a scroll-mouse icon.
-- Live readouts: a running clock with a time zone, a BPM counter, a sun-position time slider, an image counter.
-- Carousels with pause buttons and "01/03" counters; a logo marquee; a mute icon in the header.
+- Loaders that count: a percentage and a three-digit number, both set very large.
+- Word-by-word and letter-by-letter reveals, caught with the last words still grey, lowered or missing.
+- Blur-in on logos and section titles; text tumbling in 3D perspective on one intro.
+- Arcs of cards that look built to rotate on scroll, with a "scroll to explore" line.
+- A logo marquee, a services marquee inside a pill, a carousel with a pause button, a live city clock.
 
 Copy:
-- Two-clause promises with a full stop: "Talk to your books. Keep what you learn.", "DJing, reinvented. Live, free, on your Mac.", "Sunlight on your desktop."
-- Studios pitch on maturity: "Be seen for the business you have become.", "Your company has evolved, but your brand hasn't?", "companies ready to be taken seriously."
-- Price and platform stated plainly in small print: "Free until 2027.", "One-time purchase. Pay more at checkout if you like.", "macOS 15 or later · Apple Silicon".
-- AI appears only as a feature tab ("AI assistant") or a verb ("talk to"). The anti-AI positioning of last month is absent.
-- Pages ask a question of the visitor: "Can you spot them?", "How can I help?".
+- Plain description first: the headline says what the thing is or does. Two-sentence headlines survive on 2 pages: "Collect anything on your computer. Find it by what's in it."
+- Terms in small print under the button: "No account or login", "Free for 15 days", "One-time license, no subscription".
+- Local and private as a selling point on 3 product pages: "works offline", "Your data never leaves your Mac".
+- AI is a working part, not the headline: agents to monitor, a model that runs on the computer, an assistant integration. About 6 pages mention it.
+- Studios promise fit and worth: work that suits the business, a presence that does good work justice, a brand people remember.
+- Proof is numeric: "5,0" with stars, "100+", "500,000+".
 
 Counter-moves:
-- pre-stealth.com: the whole frame is a pixel-art street scene you tap to play, under a condensed serif with an italic second clause. It turns a landing page into a game board.
-- www.dapan.es: no headline, no nav; a 1-bit mint-on-black dithered chess board is the navigation, with "Drag to move around".
-- solea-dj.com: pure black with a pixel-grid waveform in orange, brown and blue as the hero image and a live BPM readout. The product's own signal is the picture.
-- sunstill.app: the product's effect, sunlight through blinds on a warm brown wall, is the ground itself, with a serif headline set low left and the real menu-bar panel top right.
-- theblackdial.com: a near-black wall of about 100 image tiles with only a corner wordmark and an image count. No pitch at all.
-- uncut.wtf: a flat mid-grey (#B8B8B8) with a swash display wordmark edge to edge and the category index as the page.
-- vibemedia.pl: the headline sentence carries inline icon chips with blurred halos, so the words become objects.
+- www.tar.com: a full blue field (#467CEA) with dithered terrain, and the headline cut into one white box per word, set right of centre. Colour is the ground.
+- pokerbot.sequoiacap.com: the page is a line-numbered mono document in capitals, with inverted bars for emphasis, a rule made of equals signs and a dotted map. No hero, no button.
+- www.dejiajetomobi.com: the name in blackletter across the bottom edge, a tick-mark ruler as the nav, and the whole CV in four plain columns.
+- hanspellejart.dk: an exact half split, one cropped black letter against one full-height photograph, with a caption in the corner.
+- new.life.com: one printed magazine in an empty white field, with heavy condensed caps pinned to the two bottom corners.
+- dezigma.com: no pitch. The catalogue is the homepage, with search, filters and an empty detail panel waiting for a click.
+- speako.xyz: a scratched hand-drawn logo that overlaps the grid, with matching scribbled marks beside the section title.
 
 New since last digest:
-- Pixel art and 1-bit dither as the main image, on about 3 pages.
-- Condensed transitional serif as the headline face, often with an italic phrase.
-- Warm window-light photography: sunlight bands on walls, backlit curtains.
-- Segmented tab controls above a product demo.
-- Centred floating pill or dock navigation.
-- Dark small-radius rectangular buttons in place of pills.
-- Plain price and platform lines ("one-time purchase", "Free until 2027.").
+- Cool white and near-black in nearly equal numbers, in place of warm off-white.
+- Tilted rounded cards fanned in an arc or scattered around the headline.
+- Blue, then green, in the accent slot.
+- The full pill button is back as the commoner shape.
+- Counting loaders, and about twice as many frames caught in an intro (about 10 of 28, from about 5 of 22).
+- Local-first and no-account claims beside the button.
+- Near-black stone and concrete texture.
 
 Fading:
-- The name set edge to edge in heavy wide caps: from about 10 of 29 to about 3 of 22.
-- Rendered chrome, glass and ceramic hero objects: none in chrome or ceramic this month.
-- Thermal, gradient-map and false-colour photo treatments: none.
-- Uppercase location lines with an interpunct: about 1.
-- Copy that names the generic AI look as the enemy: none.
-- Acid lime and electric violet accents: one lime chip only. Orange has taken the accent slot.
-- Pill buttons with a circled arrow docked at the end: none.
+- Warm putty and cream grounds: from about 7 to none.
+- Orange-red as the one accent: from about 5 to none; the only red is a logo.
+- The condensed transitional serif headline: from about 4 to none.
+- Warm window light: one curtain photograph, darkened and grey.
+- Pixel-art scenes: none. Dither stays, as terrain and texture.
+- The segmented tab row above a product demo: none. The same control has moved into the nav.
 
 Register tells:
 On-trend:
-- A condensed transitional serif headline in sentence case with one italic phrase.
-- A pixel-art scene or a 1-bit dithered image as the hero.
-- Warm sunlight-through-blinds or backlit-curtain photography as a full-frame ground.
-- A centred floating pill nav or bottom dock instead of a top bar.
-- A segmented tab pill with a dark active segment above the product demo.
-- A dark rectangular button with a 4–10px radius, or an arrow in a square tile at its end.
-- One orange-red accent (#E8461E–#FF5A2E) on a warm off-white or black ground.
-- A small-print line stating the price or platform under the CTA.
+- Rounded cards tilted at different angles, in an arc or scattered either side of a centred headline.
+- A pure white or near-black ground with no interface colour except one blue or green.
+- A tight grotesk headline at regular or medium weight, in sentence case, with a black pill button under it.
+- A small capsule nav floating at the top centre, with the active item in its own grey pill.
+- A recreated desktop with menu bar and clock, in a large-radius frame cropped by the fold.
+- A "no account", "works offline" or "one-time" line directly under the download button.
+- A dot grid or white dither forming terrain, a map or a faint hero ground.
+- Near-black stone or concrete texture filling cards or the hero.
 Dated:
-- A name in heavy wide caps bleeding off the edge of the frame as the whole hero.
-- A single chrome or glass object centred in an empty field.
-- A thermal or gradient-map false-colour photo.
-- An uppercase "STUDIO · CITY" location line above the headline.
-- A pill button with a circled arrow docked at its right end.
-- Copy that names the generic AI look as the thing to avoid.
-- A glowing purple or lime halo behind a floating 3D object on black.
-- Acid lime #D8F33A as the only accent.
+- A warm putty or cream ground with one orange-red accent.
+- A condensed serif headline with one italic phrase, centred over a product shot.
+- Sunlight through blinds as the full-frame ground.
+- A segmented tab row sitting between the headline and the product demo.
+- A single chrome or glass object floating in an empty field.
+- A heavy all-caps studio name bleeding off the frame as the whole hero.
+- A purple or violet glow behind a floating 3D object on black.
